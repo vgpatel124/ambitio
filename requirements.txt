@@ -1,0 +1,21 @@
+# Core LLM / API
+groq==0.13.0
+python-dotenv==1.0.1
+
+# Document ingestion + OCR
+PyMuPDF==1.24.13          # fitz: primary text/layout extraction
+pytesseract==0.3.13       # OCR fallback for scanned pages (needs system `tesseract`)
+Pillow==11.0.0            # image handling for the OCR path
+
+# Chunking / tokenisation
+tiktoken==0.8.0
+
+# Embeddings + vector store
+sentence-transformers==3.3.1
+chromadb==0.5.20
+
+# UI
+streamlit==1.40.2
+
+# Sample PDF generation
+reportlab==4.2.5

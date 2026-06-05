@@ -1,0 +1,63 @@
+{
+  "source_file": "contract_dispute.pdf",
+  "pages": 2,
+  "extraction_methods": [
+    "pymupdf",
+    "tesseract_ocr"
+  ],
+  "fields": {
+    "parties": [
+      {
+        "name": "Apex Infra Constructions Pvt. Ltd.",
+        "role": "Plaintiff"
+      },
+      {
+        "name": "Skyline Developers LLP",
+        "role": "Defendant"
+      }
+    ],
+    "dates": [
+      {
+        "date": "12 March 2022",
+        "event": "Construction Agreement"
+      },
+      {
+        "date": "30 June 2023",
+        "event": "Milestones I to III completion"
+      },
+      {
+        "date": "15 August 2023",
+        "event": "Plaintiff's reminder"
+      },
+      {
+        "date": "02 September 2023",
+        "event": "Statutory demand notice"
+      },
+      {
+        "date": "21 October 2024",
+        "event": "Document dated"
+      }
+    ],
+    "amounts": [
+      {
+        "value": "Rs. 2,45,00,000/-",
+        "description": "Total contract value"
+      },
+      {
+        "value": "Rs. 78,50,000/-",
+        "description": "Third milestone amount"
+      },
+      {
+        "value": "Rs. 5,00,000/-",
+        "description": "Liquidated damages"
+      }
+    ],
+    "key_claims": [
+      "Breach of Construction Agreement",
+      "Non-payment of third milestone amount",
+      "Entitlement to liquidated damages"
+    ],
+    "document_number": "CS(COMM) 482 OF 2024",
+    "document_type": "Commercial Suit"
+  }
+}

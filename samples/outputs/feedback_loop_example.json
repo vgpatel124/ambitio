@@ -1,0 +1,15 @@
+{
+  "doc_id": "contract_dispute.pdf",
+  "operator_edit_summary": "Renamed 'Case Overview' to 'Executive Case Overview' and appended a 'Recommended Next Steps' section.",
+  "instructions_learned_from_edit": [
+    "Use descriptive section headings",
+    "Include a section for recommended next steps",
+    "Confirm all monetary amounts are stated in both figures and words"
+  ],
+  "instructions_available_for_next_draft": [
+    "Use descriptive section headings",
+    "Include a section for recommended next steps",
+    "Confirm all monetary amounts are stated in both figures and words"
+  ],
+  "note": "On the next draft these instructions are injected into the system prompt under 'Previous operator corrections — apply these:'."
+}

@@ -1,0 +1,24 @@
+{
+  "query": "Case Fact Summary for this contract dispute: parties involved, key facts, important dates, financial amounts, obligations and key claims",
+  "source_file": "contract_dispute.pdf",
+  "low_confidence": false,
+  "top_score": 0.4597,
+  "evidence": [
+    {
+      "label": "C1",
+      "chunk_text": "IN THE HIGH COURT OF JUDICATURE AT BOMBAY\nORDINARY ORIGINAL CIVIL JURISDICTION\nCOMMERCIAL SUIT NO. CS(COMM) 482 OF 2024\nApex Infra Constructions Pvt. Ltd., a company incorporated under the Companies Act, having its\nregistered office at 14 Marine Lines, Mumbai 400020 ... Plaintiff\nversus\nSkyline Developers LLP, a limited liability partnership having its principal place of business at Plot\n9, Hiranandani Estate, Thane 400607 ... Defendant\nSTATEMENT OF CLAIM\n1. The Plaintiff and the Defendant entered into a Construction Agreement dated 12 March 2022 for\nthe construction of a residential tower at Powai, Mumbai, for a total contract value of Rs.\n2,45,00,000/- (Rupees Two Crore Forty-Five Lakh only).\n2. Under the said Agreement, the Defendant was obligated to release payment in four milestones.\nThe Plaintiff completed Milestones I to III on or before 30 June 2023, raising tax invoice no.\nAIC/2023/0457.\n3. The Defendant failed and neglected to pay the third milestone amount of Rs. 78,50,000/-\n(Rupees Seventy-Eight Lakh Fifty Thousand only) despite the Plaintiff's reminder dated 15 August\n2023.\n4. The Plaintiff issued a statutory demand notice dated 02 September 2023 calling upon the\nDefendant to clear the outstanding dues together with interest at 18% per annum. The Defendant\ndid not respond.\n5. By reason of the Defendant's breach, the Plaintiff has suffered loss and is further entitled to\nliquidated damages of Rs. 5,00,000/- as stipulated under Clause 11.3 of the Agreement.\nRELIEFS SOUGHT\n(a) A decree directing the Defendant to pay Rs. 78,50,000/- with interest; (b) liquidated damages of\nRs. 5,00,000/-; (c) costs of the suit; and (d) such further relief as this Hon'ble Court deems fit.\nPlace: Mumbai     Dated: 21 October 2024",
+      "page_num": 1,
+      "chunk_index": 0,
+      "similarity_score": 0.4597,
+      "source_file": "contract_dispute.pdf"
+    },
+    {
+      "label": "C2",
+      "chunk_text": "Advocate for the Plaintiff",
+      "page_num": 2,
+      "chunk_index": 1,
+      "similarity_score": 0.3105,
+      "source_file": "contract_dispute.pdf"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "query": "Case Fact Summary for this legal notice: parties involved, key facts, important dates, financial amounts, obligations and key claims",
+  "source_file": "property_notice.pdf",
+  "low_confidence": true,
+  "top_score": 0.3845,
+  "evidence": [
+    {
+      "label": "C1",
+      "chunk_text": "LEGAL NOTICE\n(Under Section 106 of the Transfer of Property Act, 1882)\nReference No. LN/RK/2024/118    Dated: 10 January 2024\nFrom: Mr. Rajesh Kumar Menon, residing at Flat 7B, Sea Pearl Apartments, Carter Road, Bandra\n(West), Mumbai 400050 (the 'Landlord').\nTo: M/s Greenfield Retail Ventures, through its proprietor, occupying Shop No. 14, Linking Road,\nBandra (West), Mumbai 400050 (the 'Tenant').\nRE: TERMINATION OF TENANCY AND DEMAND FOR ARREARS\n1. My client let out the commercial premises bearing Shop No. 14, Linking Road, Bandra (West), to\nyou under a registered Leave and Licence Agreement dated 01 April 2021 at a monthly rent of Rs.\n1,20,000/- (Rupees One Lakh Twenty Thousand only), payable by the 5th of each month.\n2. You have defaulted in payment of rent for the period August 2023 to January 2024, resulting in\narrears of Rs. 7,20,000/- (Rupees Seven Lakh Twenty Thousand only), despite repeated oral\nreminders.\n3. You have further sub-let a portion of the premises without written consent, in breach of Clause 8\nof the said Agreement.\n4. By this notice, my client hereby terminates your tenancy with effect from 28 February 2024 and\ncalls upon you to (i) clear the entire arrears of Rs. 7,20,000/- with interest at 12% per annum, and\n(ii) hand over vacant and peaceful possession of the premises on or before 28 February 2024.\n5. Take notice that on your failure to comply, my client shall be constrained to initiate eviction\nproceedings for recovery of possession and arrears, entirely at your risk as to costs and\nconsequences.\nYours faithfully,\nAdv. S. Iyer, Counsel for Mr. Rajesh Kumar Menon",
+      "page_num": 1,
+      "chunk_index": 0,
+      "similarity_score": 0.3845,
+      "source_file": "property_notice.pdf"
+    }
+  ]
+}
